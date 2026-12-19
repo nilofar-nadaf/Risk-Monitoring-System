@@ -1,2 +1,3 @@
-2026/12/19-23:12:37.303 98c Creating DB C:\Users\nadaf\OneDrive\Documents\Risk_Monitoring_System\.metadata\.plugins\org.eclipse.swt\EBWebView\Default\Local Storage\leveldb since it was missing.
-2026/12/19-23:12:37.365 98c Reusing MANIFEST C:\Users\nadaf\OneDrive\Documents\Risk_Monitoring_System\.metadata\.plugins\org.eclipse.swt\EBWebView\Default\Local Storage\leveldb/MANIFEST-000001
+2026/12/19-23:23:13.989 725c Reusing MANIFEST C:\Users\nadaf\OneDrive\Documents\Risk_Monitoring_System\.metadata\.plugins\org.eclipse.swt\EBWebView\Default\Local Storage\leveldb/MANIFEST-000001
+2026/12/19-23:23:13.990 725c Recovering log #3
+2026/12/19-23:23:13.993 725c Reusing old log C:\Users\nadaf\OneDrive\Documents\Risk_Monitoring_System\.metadata\.plugins\org.eclipse.swt\EBWebView\Default\Local Storage\leveldb/000003.log 

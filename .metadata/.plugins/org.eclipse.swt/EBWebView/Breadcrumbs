@@ -1,30 +1,57 @@
-0:24:59 Microsoft.Shutdown.TabStripModel.CloseWebContentses_FastShutdown
-0:24:59 Tab5 RenderProcessGone
-0:24:59 Microsoft.UnloadController.ClearUnloadState
-0:24:59 Microsoft.Shutdown.TabStripModel.RunUnloadListenerBeforeClosing_false
-0:24:59 Microsoft.Shutdown.TabStripModel.InternalCloseTabsImpl_ClosedAll
-0:24:59 Microsoft.Shutdown.TabStripModel.SendDetachWebContentsNotifications
-0:24:59 Microsoft.UnloadController.ClearUnloadState
-0:24:59 Browser5 Close Tab5 at 0
-0:24:59 Microsoft.Shutdown.OnWindowClosing
-0:24:59 Microsoft.UnloadController.IsUnclosableApp_IsNotWebApp
-0:24:59 Microsoft.UnloadController.HasCompletedUnloadProcessing_True
-0:24:59 Microsoft.Shutdown.OnWindowClosing_MaybeClearBrowsingDataOnExit
-0:24:59 Microsoft.Shutdown.OnWindowClosing_ClearBrowsingDataOnExitNotInProgress
-0:24:59 Microsoft.Shutdown.OnWindowClosingPostClearBrowsingData_NoBrowsingDataCleared
-0:24:59 Widget Closed: WebView2MinimalFrame
-0:24:59 Microsoft.UnloadController.TabStripEmpty
-0:24:59 Widget Closed: WebView2MinimalFrame
-0:24:59 Microsoft.UnloadController.HasCompletedUnloadProcessing_True
-0:24:59 Microsoft.Shutdown.OnWindowClosing
-0:24:59 Microsoft.Shutdown.OnWindowClosing_DeleteScheduled
-0:24:59 Microsoft.Last_Browser_Removed
-0:24:59 Widget Closed: WebView2MinimalFrame
-0:24:59 Microsoft.Shutdown.ShutdownIfNoBrowsers
-0:24:59 Microsoft.Shutdown.SetTryingToQuit_Quitting
-0:24:59 Microsoft.Shutdown.NotifyAppTerminating
-0:24:59 Microsoft.Shutdown.OnAppExiting
-0:24:59 Microsoft.Shutdown.HandleAppExitingForPlatform_Aura
-0:24:59 Microsoft.Shutdown.HandleAppExitingForPlatform_Aura.NotificationUIManager_StartShutdown
-0:24:59 Microsoft.Shutdown.HandleAppExitingForPlatform_Aura.CloseAllSecondaryWidgets
-0:24:59 Shutdown
+0:04:29 Memory Pressure: None
+0:05:27 Memory Pressure: Moderate
+0:05:29 Memory Pressure: None
+0:05:31 Memory Pressure: Moderate
+0:05:41 Memory Pressure: Moderate
+0:05:51 Memory Pressure: Moderate
+0:06:01 Memory Pressure: Moderate
+0:06:11 Memory Pressure: Moderate
+0:06:21 Memory Pressure: Moderate
+0:06:31 Memory Pressure: Moderate
+0:06:41 Memory Pressure: Moderate
+0:06:51 Memory Pressure: Moderate
+0:07:01 Memory Pressure: Moderate
+0:07:11 Memory Pressure: Moderate
+0:07:21 Memory Pressure: Moderate
+0:07:31 Memory Pressure: Moderate
+0:07:41 Memory Pressure: Moderate
+0:07:51 Memory Pressure: Moderate
+0:08:01 Memory Pressure: Moderate
+0:08:11 Memory Pressure: Moderate
+0:08:21 Memory Pressure: Moderate
+0:08:31 Memory Pressure: Moderate
+0:08:41 Memory Pressure: Moderate
+0:08:42 Memory Pressure: None
+0:10:06 Memory Pressure: Moderate
+0:10:10 Memory Pressure: None
+0:10:28 Memory Pressure: Moderate
+0:10:36 Memory Pressure: None
+0:10:38 Memory Pressure: Moderate
+0:10:48 Memory Pressure: Moderate
+0:10:50 Memory Pressure: None
+0:15:46 Memory Pressure: Moderate
+0:15:56 Memory Pressure: Moderate
+0:16:06 Memory Pressure: Moderate
+0:16:16 Memory Pressure: Moderate
+0:16:26 Memory Pressure: Moderate
+0:16:36 Memory Pressure: Moderate
+0:16:46 Memory Pressure: Moderate
+0:16:52 Memory Pressure: None
+0:16:54 Memory Pressure: Moderate
+0:17:04 Memory Pressure: Moderate
+0:17:14 Memory Pressure: Moderate
+0:17:24 Memory Pressure: Moderate
+0:17:34 Memory Pressure: Moderate
+0:17:44 Memory Pressure: Moderate
+0:17:54 Memory Pressure: Moderate
+0:18:04 Memory Pressure: Moderate
+0:18:14 Memory Pressure: Moderate
+0:18:24 Memory Pressure: Moderate
+0:18:34 Memory Pressure: Moderate
+0:18:41 Memory Pressure: None
+0:34:52 Memory Pressure: Moderate
+0:35:02 Memory Pressure: Moderate
+0:35:12 Memory Pressure: Moderate
+0:35:22 Memory Pressure: Moderate
+0:35:32 Memory Pressure: Moderate
+0:35:35 Microsoft.Shutdown.OnWindowClosing

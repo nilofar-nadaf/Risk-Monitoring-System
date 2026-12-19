@@ -17,3 +17,13 @@
 2026-12-19 17:53:14.030: [INFO] BookmarksLoadDropped droppedNodes=0
 2026-12-19 17:53:14.030: [INFO] BookmarksSnapshot Startup total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1
 2026-12-19 18:18:12.918: [INFO] BookmarksSnapshot Shutdown total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1
+2026-12-19 19:19:37.018: [INFO] CurrentProfilePath: C:\Users\nadaf\OneDrive\Documents\Risk_Monitoring_System\.metadata\.plugins\org.eclipse.swt\EBWebView\Default
+2026-12-19 19:19:37.018: [INFO] Profiles total count: 1
+2026-12-19 19:19:37.018: [INFO] Profile: name=Profile 1 path=C:\Users\nadaf\OneDrive\Documents\Risk_Monitoring_System\.metadata\.plugins\org.eclipse.swt\EBWebView\Default lastActive=2026-12-19T17:43:40.222Z
+2026-12-19 19:19:37.018: [INFO] LastUsedProfileDir: C:\Users\nadaf\OneDrive\Documents\Risk_Monitoring_System\.metadata\.plugins\org.eclipse.swt\EBWebView\Default
+2026-12-19 19:19:37.018: [INFO] MostRecentlyActiveProfile: name=Profile 1 path=C:\Users\nadaf\OneDrive\Documents\Risk_Monitoring_System\.metadata\.plugins\org.eclipse.swt\EBWebView\Default lastActive=2026-12-19T17:43:40.222Z
+2026-12-19 19:19:37.018: [INFO] OnDoneLoading sync enabled: 0
+2026-12-19 19:19:37.018: [INFO] BookmarkModelLoaded, ids_reassigned: 0
+2026-12-19 19:19:37.018: [INFO] BookmarksLoadDropped droppedNodes=0
+2026-12-19 19:19:37.018: [INFO] BookmarksSnapshot Startup total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1
+2026-12-19 19:55:12.185: [INFO] BookmarksSnapshot Shutdown total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1
