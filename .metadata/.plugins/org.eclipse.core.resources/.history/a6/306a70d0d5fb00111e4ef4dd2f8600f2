@@ -1,0 +1,18 @@
+import java.util.List;
+
+/**
+ * All the numbers shown in the business summary.
+ */
+public class Summary {
+    int total;
+    int successCount;
+    int failedCount;
+    int pendingCount;
+    double successValue;
+    double successRate;      // percentage, 0-100
+    int lowCount;
+    int mediumCount;
+    int highCount;
+    Transaction highest;     // highest-value transaction (null when there is no data)
+    List<Transaction> queue; // HIGH-risk review queue, already sorted
+}
