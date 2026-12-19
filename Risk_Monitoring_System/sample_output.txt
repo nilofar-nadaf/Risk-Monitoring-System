@@ -1,0 +1,34 @@
+Input file: transactions.csv | rows read: 8 | valid: 8 | rejected: 0
+
+=== ALL TRANSACTIONS ===
+Transaction ID   Amount (INR)  Payment status Score / 5  Risk
+------------------------------------------------------------------
+TX101                   2,500  SUCCESS                0  LOW
+TX102                  15,000  FAILED                 5  HIGH
+TX103                  12,000  SUCCESS                3  MEDIUM
+TX104                     800  FAILED                 2  MEDIUM
+TX105                  10,000  SUCCESS                4  HIGH
+TX106                     500  PENDING                1  LOW
+TX107                   7,500  SUCCESS                0  LOW
+TX108                  20,000  FAILED                 4  HIGH
+
+=== HIGH-RISK REVIEW QUEUE (manual review, not confirmed fraud) ===
+Transaction ID   Amount (INR)  Status   Score  Why flagged
+------------------------------------------------------------------
+TX102                  15,000  FAILED       5  amount >= 10,000, 3+ failed logins, new device
+TX105                  10,000  SUCCESS      4  amount >= 10,000, 3+ failed logins
+TX108                  20,000  FAILED       4  amount >= 10,000, 3+ failed logins
+
+=== BUSINESS SUMMARY ===
+Valid transactions: 8 | Successful: 4 | Failed: 3 | Pending: 1
+Successful payment value: INR 32,000 | Success rate: 50%
+Low: 3 | Medium: 2 | High: 3
+Highest-value transaction: TX108 (INR 20,000)
+High-risk review queue: TX102, TX105, TX108
+
+=== REJECTED ROWS (not used in any total) ===
+None. All rows were valid.
+
+=== SEARCH BY TRANSACTION ID ===
+Search TX103: Score 3, MEDIUM | INR 12,000, SUCCESS, 0 failed login(s), NEW device
+Search TX999: Not found (no transaction with this ID)
